@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+*.egg-info/
+
+# ComfyUI
+models/
+output/
+temp/
+input/
+
+# Secrets
+.env
+secrets.yml
+*.key
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
